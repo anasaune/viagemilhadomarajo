@@ -7,7 +7,12 @@
 <meta name="description" content="Me ajude a chegar ao Marajó: viagem missionária a Breves, Ilha do Marajó (PA).">
 
 <script>
-Oi, me chamo Ana!
+// Meta da arrecadação (use ponto para centavos: 3500 ou 3500.50)
+const META = 3500;
+
+// Texto que aparece na caixa "Por que estou arrecadando".
+// Pode pular linha à vontade, só não apague as crases ` do começo e do fim.
+const TEXTO = `Oi, me chamo Ana!
 Em 11 de janeiro estarei embarcando para Breves, Ilha do Marajó para participar de uma escola de missões.
 Serão duas semanas, sendo uma teórica e uma prática, na comunidade da ilha.
 
@@ -20,23 +25,40 @@ Por isso, preciso da sua ajuda querido irmão/irmã! A primeira maneira ajudando
 gostaria de contar com sua oração, por esse tempo que estarei lá e por todos que estarão indo, assim como eu.
 Posso contar com sua ajuda?!
 
-*Todo valor depositado, ao final do dia, será atualizado.
-
-// Meta da arrecadação (use ponto para centavos: 3500 ou 3500.50)
-const META = 3500;
-
-// Texto que aparece na caixa "Por que estou arrecadando".
-// Pode pular linha à vontade, só não apague as crases ` do começo e do fim.
-const TEXTO = `Escreva aqui o seu texto.`;
+*Todo valor depositado, ao final do dia, será atualizado.`;
 
 // Sua chave Pix ou contato. Deixe "" para não mostrar.
-const PIX = "";
+const PIX = "2b869a4f-4f25-42ab-9596-563fcee5e8f1";
 
 // Cada valor que você ganhar vira uma linha aqui.
 // Formato: { valor: 50, de: "Nome ou origem", data: "AAAA-MM-DD" },
 const CONTRIBUICOES = [
-  // { valor: 50, de: "Tia Marta", data: "2026-12-07" },
-  // { valor: 120.50, de: "Rifa", data: "2026-12-10" },
+  { valor: 35, data: "2026-12-05" },
+  { valor: 300, data: "2026-12-05" },
+  { valor: 10, data: "2026-12-05" },
+  { valor: 10, data: "2026-12-05" },
+  { valor: 15, data: "2026-12-05" },
+  { valor: 15, data: "2026-12-05" },
+  { valor: 10, data: "2026-12-05" },
+  { valor: 10, data: "2026-12-05" },
+  { valor: 100, data: "2026-12-05" },
+  { valor: 15, data: "2026-12-05" },
+  { valor: 10, data: "2026-12-05" },
+  { valor: 10, data: "2026-12-05" },
+  { valor: 10, data: "2026-12-05" },
+  { valor: 10, data: "2026-12-05" },
+  { valor: 10, data: "2026-12-05" },
+  { valor: 20, data: "2026-12-05" },
+  { valor: 75, data: "2026-12-06" },
+  { valor: 50, data: "2026-12-06" },
+  { valor: 20, data: "2026-12-06" },
+  { valor: 10, data: "2026-12-06" },
+  { valor: 10, data: "2026-12-06" },
+  { valor: 30, data: "2026-12-06" },
+  { valor: 10, data: "2026-12-06" },
+  { valor: 100, data: "2026-12-06" },
+  { valor: 10, data: "2026-12-06" },
+  { valor: 150, data: "2026-12-07" },
 ];
 
 /* ===================== fim da parte editável ===================== */
@@ -159,7 +181,7 @@ $('texto').textContent = txt;
 $('sobreTxt').hidden = !txt;
 const pix = (typeof PIX === 'string' ? PIX : '').trim();
 $('pixBox').hidden = !pix; $('pixVal').textContent = pix;
-$('pixTxt').textContent = pix ? 'Envie qualquer valor pelo Pix:' : 'Fale comigo diretamente para combinar sua contribuição. Obrigada!';
+$('pixTxt').textContent = pix;
 $('pixTxt').className = pix ? '' : 'vazio';
 $('cpBtn').onclick = async () => {
   try { await navigator.clipboard.writeText(pix); $('cpBtn').textContent = 'Copiado!'; }
